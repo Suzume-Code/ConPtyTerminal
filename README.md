@@ -14,7 +14,7 @@ ConPTYを利用するWinForms用端末コントロールです。<br>
 MS-DOS で `コンパイル.bat` を実行し、ビルドしてください。<br>
 素のウィンドウズで実行できる環境であれば問題ありません。
 
-## ホストアプリでの利用 /Use in the Host Application
+## ホストアプリでの利用 / Use in the Host Application
 
 1. ホスト側をWindows Formsアプリケーション (.NET Framework 4.8.1) にします。
 2. `ConPtyTerminal.dll` への参照を追加します。
@@ -73,7 +73,17 @@ public partial class MainForm : Form
 ```
 
 ### 実装画面 / Implementation Screen
-<img src="./fig/sample2.png" width="600">
+<img src="./fig/sample2.png">
+
+```csharp
+terminal = new ConPtyTerminal();
+terminal.Location = new Point(10, 460);
+terminal.Size = new Size(780, 400);
+terminal.TabStop = false;
+terminal.BackColor = Color.Black;
+terminal.ForeColor = Color.LimeGreen;
+terminal.Font = new Font("MS Gothic", 11f, FontStyle.Regular);
+```
 
 ## 公開API / Public API
 
