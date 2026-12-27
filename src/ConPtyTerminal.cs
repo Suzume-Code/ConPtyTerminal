@@ -66,6 +66,11 @@ namespace ConPty
             Start("\"" + comspec + "\" /Q");
         }
 
+        public void StartPowerShell()
+        {
+            Start("PowerShell.exe");
+        }
+
         public void Start(string commandLine)
         {
             if (_disposed) throw new ObjectDisposedException("ConPtyTerminal");
