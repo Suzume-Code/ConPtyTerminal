@@ -89,6 +89,7 @@ terminal.Font = new Font("MS Gothic", 11f, FontStyle.Regular);
 
 - `Start(string commandLine)` : 指定したコマンドラインで起動
 - `StartCommandPrompt()` : cmd.exeを起動
+- `StartPowerShell()` : PowerShellを起動
 - `Write(string text)` : UTF-8で入力を送信
 - `Stop()` : セッションを終了
 - `IsRunning` : 起動状態
